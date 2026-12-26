@@ -46,10 +46,10 @@ Your GPU is at home, but you need to be out and about. Shambu checks that the tw
 
 A desktop app for job seekers, with local models, your own API keys or optional Zebby credits.
 
-**[Download for Windows or Mac](https://github.com/desigrit/zebby-the-scout/releases/latest)** &nbsp; / &nbsp; [Repository](https://github.com/desigrit/zebby-the-scout)
+**[Download for Windows or Mac](https://github.com/desigrit/zebby-the-scout/releases/latest)** &nbsp; / &nbsp; [Watch the 22-second tour](https://zebbythescout.com/assets/zebby-tour.mp4) &nbsp; / &nbsp; [Repository](https://github.com/desigrit/zebby-the-scout)
 
 <a href="https://github.com/desigrit/zebby-the-scout/blob/main/docs/screenshots/zebby-collage.png">
-  <img src="assets/zebby-collage.jpg" width="1200" alt="Zebby's Plan and Applications screens, showing resume matching, ATS keywords and application tracking. Open the full-size image.">
+  <img src="assets/zebby-collage.jpg" width="1200" alt="Zebby applications, match analysis and resume edits in light and dark themes.">
 </a>
 
 <sub>Sample applications and analysis results.</sub>
